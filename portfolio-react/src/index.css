@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-light: #007bff;
+  --color-primary-dark: #3b82f6;
+
+  /* Fonts */
+  --font-family-sans: 'Poppins', sans-serif;
+  --font-family-mono: monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 transition-colors duration-300;
+  }
+  
+  html.dark body {
+    @apply bg-slate-900 text-slate-100;
+  }
+}
+
+.gradient-text {
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
